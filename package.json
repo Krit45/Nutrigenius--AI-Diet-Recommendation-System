@@ -1,0 +1,10 @@
+{
+  "name": "nutrigenius-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NutriGenius AI static website: personalized 7-day Indian meal plans, recipes, food diary, grocery list and health calculators.",
+  "scripts": {
+    "start": "npx --yes serve -l 5173 .",
+    "start:python": "python3 -m http.server 5173"
+  }
+}
