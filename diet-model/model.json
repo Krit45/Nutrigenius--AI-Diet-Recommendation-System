@@ -1,0 +1,12 @@
+{
+ "type": "lookup",
+ "input": "Disease_Type",
+ "output": "Diet_Recommendation",
+ "rules": {
+  "Diabetes": "Low_Carb",
+  "Hypertension": "Low_Sodium",
+  "None": "Balanced",
+  "Obesity": "Balanced"
+ },
+ "note": "Synthetic dataset: label is fully determined by Disease_Type. Other columns carry no signal."
+}
