@@ -1,0 +1,123 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "NutriGenius AI API",
+    "version": "1.0.0",
+    "description": "Starter OpenAPI contract. Expand schemas and responses during implementation."
+  },
+  "servers": [
+    {
+      "url": "https://api.example.com/api/v1"
+    }
+  ],
+  "paths": {
+    "/auth/register": {
+      "post": {
+        "summary": "Register a user",
+        "responses": {
+          "201": {
+            "description": "Created"
+          },
+          "400": {
+            "description": "Validation error"
+          }
+        }
+      }
+    },
+    "/auth/login": {
+      "post": {
+        "summary": "Log in",
+        "responses": {
+          "200": {
+            "description": "Authenticated"
+          },
+          "401": {
+            "description": "Invalid credentials"
+          }
+        }
+      }
+    },
+    "/profile": {
+      "get": {
+        "summary": "Get current user's profile",
+        "responses": {
+          "200": {
+            "description": "Profile"
+          }
+        }
+      },
+      "put": {
+        "summary": "Create or update profile",
+        "responses": {
+          "200": {
+            "description": "Updated"
+          }
+        }
+      }
+    },
+    "/diet-plans/generate": {
+      "post": {
+        "summary": "Start AI-assisted diet plan generation",
+        "responses": {
+          "202": {
+            "description": "Generation job accepted"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "422": {
+            "description": "Safety review required"
+          }
+        }
+      }
+    },
+    "/foods": {
+      "get": {
+        "summary": "Search approved foods",
+        "responses": {
+          "200": {
+            "description": "Food results"
+          }
+        }
+      }
+    },
+    "/meal-logs": {
+      "get": {
+        "summary": "List food logs",
+        "responses": {
+          "200": {
+            "description": "Food logs"
+          }
+        }
+      },
+      "post": {
+        "summary": "Create food log",
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/grocery-lists/from-plan": {
+      "post": {
+        "summary": "Generate grocery list from a plan",
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/assistant/messages": {
+      "post": {
+        "summary": "Send a message to the nutrition assistant",
+        "responses": {
+          "200": {
+            "description": "Assistant response"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "nutrigenius",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev:api": "npm run dev -w @ng/api",
+    "dev:web": "npm run dev -w @ng/web",
+    "test": "npm test -w @ng/shared",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present"
+  }
+}
